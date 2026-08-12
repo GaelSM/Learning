@@ -9,9 +9,7 @@
 > **Business Rules**. They are the core logic, constraints, and calculations that govern how your business operates. They dictate how data is validated, processed, and transformed to ensure the business functions correctly and legally (e.g., calculating interest, validating an order minimum, checking age limits).
 
 ## **Screaming Architecture**
-An architecture should visibly "scream" the ***domain*** and ***business intent of the application***, not the framework or tools used to build it. When looking at the top-level directory structure, you should immediately recognize whether the project is a healthcare system, and e-commerce store, or an accounting application rather than seeing a generic framework template.
-
-Architectures are not about frameworks; frameworks are choices to be deferred. The architecture should center on ***use cases*** so the system's purpose remains obvious.
+An architecture should visibly "scream" the ***domain*** and ***business intent of the application***, not the framework or tools used to build it. When looking at the top-level directory structure, you should immediately recognize whether the project is a healthcare system, and e-commerce store, or an accounting application rather than seeing a generic framework template. Architectures are not about frameworks; frameworks are choices to be deferred. The architecture should center on ***use cases*** so the system's purpose remains obvious.
 
 ## **Clean Architecture**
 It is a unified architecture pattern that combines earlier architectures (Hexagonal Architecture, DCI, BCE) into a single concentric-ring model.
@@ -35,11 +33,11 @@ In particular, the name of something declared in an outer circle must not be men
 #### Entities
 Encapsulate ***enterprise-wide business rules*** (if you don't have an enterprise and are writing just a single application, then theses entities are the ***business objects of the application***). An entity can be an object with methods, or it can be a set of data structures and functions. They are the least likely to change when something external changes.
 #### Use cases
-It encapsulates and implements all of the use cases of the system. These use cases orchestrate the flow of data to and from the entities, and direct those entities to use their business rules to achieve goals of the use case.
+It encapsulates and implements all of the ***use cases*** of the system. These use cases orchestrate the flow of data to and from the entities, and direct those entities to use their business rules to achieve goals of the use case.
 
 We do not expect changes in this layer to affect the entities. We also do not expect this layer to be affected by changes to externalities (like database, UI, frameworks).
 #### Interface adapters
-It is a set of adapters that convert data from the format most convenient for the use cases and entities, to the format most convenient for some external agency (like database or the web) and vice versa.
+It is a set of ***adapters that convert data*** from the format most convenient for the use cases and entities, to the format most convenient for some external agency (like database or the web) and vice versa.
 #### Frameworks and drivers
 It is generally composed of frameworks and tools (like database and the web framework). In this layer is where all the details go.
 
@@ -63,4 +61,3 @@ src/
         └── *.ui.tsx / *.db.ts    (Frameworks & Drivers)
 
 ```
-## **Domain-Driven Design (DDD)**
