@@ -7,3 +7,4 @@ Information can be get from any place, but you can guide the way of researching 
 - [MDN Web Docs](https://developer.mozilla.org/en-US/).
 - [w3schools](https://www.w3schools.com/).
 - [Geeks for Geeks](https://www.geeksforgeeks.org/).
+## Configure Obsidian for the Project
