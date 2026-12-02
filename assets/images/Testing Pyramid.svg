@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <style>
+      .title { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 24px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 13px; fill: #475569; }
+      .layer-title { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 17px; font-weight: 700; fill: #ffffff; }
+      .layer-sub { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 12px; font-weight: 500; fill: #f8fafc; opacity: 0.92; }
+      .axis-label { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #334155; }
+      .axis-sub { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 11px; fill: #64748b; }
+    </style>
+    <marker id="arrow-up" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 10 L 5 0 L 10 10 z" fill="#334155" />
+    </marker>
+    <marker id="arrow-down" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 5 10 L 10 0 z" fill="#334155" />
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="12" fill="#f8fafc" />
+
+  <!-- Header -->
+  <text x="400" y="42" text-anchor="middle" class="title">The Testing Pyramid</text>
+  <text x="400" y="64" text-anchor="middle" class="subtitle">Recommended balance between execution speed, maintenance cost, and test coverage</text>
+
+  <!-- Left Axis: Slower & Costlier / Faster & Cheaper -->
+  <line x1="80" y1="115" x2="80" y2="415" stroke="#334155" stroke-width="2" marker-start="url(#arrow-up)" marker-end="url(#arrow-down)" />
+  <text x="80" y="102" text-anchor="middle" class="axis-label">Slower &amp; Costlier</text>
+  <text x="80" y="434" text-anchor="middle" class="axis-label">Faster &amp; Cheaper</text>
+
+  <!-- Top Layer: End-to-End (E2E) / UI Tests (~10%) -->
+  <polygon points="400,110 333,205 467,205" fill="#e11d48" stroke="#ffffff" stroke-width="2.5" />
+  <text x="400" y="162" text-anchor="middle" class="layer-title">E2E / UI</text>
+  <text x="400" y="180" text-anchor="middle" class="layer-sub">~10% · Few</text>
+
+  <!-- Middle Layer: Integration / API Tests (~20%) -->
+  <polygon points="330,209 470,209 542,308 258,308" fill="#d97706" stroke="#ffffff" stroke-width="2.5" />
+  <text x="400" y="254" text-anchor="middle" class="layer-title">Integration / API Tests</text>
+  <text x="400" y="274" text-anchor="middle" class="layer-sub">~20% · Moderate · Modules &amp; services</text>
+
+  <!-- Base Layer: Unit Tests (~70%) -->
+  <polygon points="255,312 545,312 615,415 185,415" fill="#0284c7" stroke="#ffffff" stroke-width="2.5" />
+  <text x="400" y="360" text-anchor="middle" class="layer-title">Unit Tests</text>
+  <text x="400" y="382" text-anchor="middle" class="layer-sub">~70% · Many · Isolated functions &amp; classes</text>
+
+  <!-- Right Axis: Scope -->
+  <line x1="720" y1="115" x2="720" y2="415" stroke="#334155" stroke-width="2" marker-start="url(#arrow-up)" marker-end="url(#arrow-down)" />
+  <text x="720" y="102" text-anchor="middle" class="axis-label">Full User Flow</text>
+  <text x="720" y="434" text-anchor="middle" class="axis-label">High Isolation</text>
+</svg>
