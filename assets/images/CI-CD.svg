@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 205" width="100%" height="auto" role="img" aria-label="Continuous Integration, Continuous Delivery, and Continuous Deployment diagram">
+  <style>
+    .title {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      fill: #111111;
+      text-anchor: middle;
+      letter-spacing: 1px;
+    }
+    .ci-label {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+      font-size: 19px;
+      fill: #063D4E;
+      text-anchor: middle;
+      letter-spacing: 0.8px;
+    }
+    .cd-label {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 500;
+      font-size: 19px;
+      fill: #FFFFFF;
+      text-anchor: middle;
+      letter-spacing: 1px;
+    }
+  </style>
+
+  <!-- Top Headers -->
+  <text x="215" y="27" class="title">CONTINUOUS</text>
+  <text x="215" y="54" class="title">INTEGRATION</text>
+
+  <text x="579" y="27" class="title">CONTINUOUS</text>
+  <text x="579" y="54" class="title">DELIVERY</text>
+
+  <text x="864" y="27" class="title">CONTINUOUS</text>
+  <text x="864" y="54" class="title">DEPLOYMENT</text>
+
+  <!-- Main Stage Backgrounds -->
+  <rect x="0" y="74" width="430" height="126" fill="#063D4E" />
+  <rect x="443" y="74" width="272" height="126" fill="#80090E" />
+  <rect x="728" y="74" width="272" height="126" fill="#B81218" />
+
+  <!-- Continuous Integration Steps & Arrows -->
+  <!-- BUILD -->
+  <rect x="20" y="97" width="96" height="80" fill="#BFE0E8" />
+  <text x="68" y="144" class="ci-label">BUILD</text>
+  <path d="M116,128 H136 V115 L158,137 L136,159 V146 H116 Z" fill="#BFE0E8" />
+
+  <!-- TEST -->
+  <rect x="165" y="97" width="96" height="80" fill="#96C3CE" />
+  <text x="213" y="144" class="ci-label">TEST</text>
+  <path d="M261,128 H281 V115 L303,137 L281,159 V146 H261 Z" fill="#96C3CE" />
+
+  <!-- MERGE & Bridge Arrow to Continuous Delivery -->
+  <rect x="310" y="97" width="96" height="80" fill="#70A7B5" />
+  <text x="358" y="144" class="ci-label">MERGE</text>
+  <path d="M406,128 H460 V115 L484,137 L460,159 V146 H406 Z" fill="#70A7B5" />
+
+  <!-- Continuous Delivery Text & Bridge Arrow to Continuous Deployment -->
+  <text x="579" y="116" class="cd-label">AUTOMATICALLY</text>
+  <text x="579" y="143" class="cd-label">RELEASE TO</text>
+  <text x="579" y="170" class="cd-label">REPOSITORY</text>
+  <path d="M715,128 H742 V115 L766,137 L742,159 V146 H715 Z" fill="#80090E" />
+
+  <!-- Continuous Deployment Text -->
+  <text x="864" y="116" class="cd-label">AUTOMATICALLY</text>
+  <text x="864" y="143" class="cd-label">DEPLOY TO</text>
+  <text x="864" y="170" class="cd-label">PRODUCTION</text>
+</svg>
